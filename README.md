@@ -4,7 +4,7 @@
 
 Start with implant set tracking, and design it so device safety reporting can join it later. Both had low visible competition, and together they follow a medical device from warehouse to patient.
 
-This report covers B2B ideas for a technical founder working with a doctor. It was prepared on 23 December 2026 from public web sources. Sales figures are planning assumptions, not forecasts.
+This report covers B2B ideas. It was prepared on 23 December 2026 from public web sources. Sales figures are planning assumptions, not forecasts.
 
 ## Compare all seven
 
