@@ -1,4 +1,4 @@
-[Compare all seven](#compare) [1. Implant set tracking](#implants) [2. Trial readiness](#trials) [3. Device safety reporting](#device-safety) [4. Scan centre compliance](#scan-centres) [5. Software approval toolkit](#software-approval) [6. Cataract consent](#cataract-consent) [7. Equipment repair network](#equipment-repair) [What to do first](#plan) [How to read the numbers](#method) [Sources](#sources)
+
 
 #tech 
 
@@ -18,13 +18,6 @@ This report covers B2B ideas for a technical founder working with a doctor. It w
 | [6. Cataract consent](#cataract-consent) | Medium | Medium | ₹40 per surgery | ₹60 lakh | ₹2.4 crore | 93,750 surgeries |
 | [7. Equipment repair network](#equipment-repair) | Medium | Slow | ₹1,20,000 per hospital a year | ₹72 lakh | ₹2.4 crore | 100 hospitals |
 
-### What changed from the eight ideas
-
-- Removed the fee tracker for visiting surgeons: a direct competitor exists and prices are low.
-- Removed worker health exams: established companies already serve employers.
-- Narrowed surgery consent to cataract surgery only.
-- Added device safety reporting, because new hospital guidance came out in September 2026.
-- Moved scan centre compliance from first to fourth. Further research found more Form F tools and state portals.
 
 ## 1. Implant and surgical set tracking
 
